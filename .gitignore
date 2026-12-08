@@ -9,3 +9,6 @@ __pycache__/
 .streamlit/secrets.toml
 .DS_Store
 Thumbs.db
+
+# Local outputs from rerunning the final notebook
+/exp3_stratified_*
