@@ -1,6 +1,6 @@
 # Smart Room Occupancy Detection
 
-A university machine learning project that predicts whether an office is **unoccupied (0)** or **occupied (1)** using five environmental measurements. The official notebook is [Occupancy_Detection_Experiment_3_Stratified.ipynb](Occupancy_Detection_Experiment_3_Stratified.ipynb). The Streamlit demo uses its fitted KNN classifier and scaler.
+A university machine learning project that predicts whether an office is **unoccupied (0)** or **occupied (1)** using five environmental measurements. The official notebook is [Smart_Room_Occupancy_Detection.ipynb](Smart_Room_Occupancy_Detection.ipynb). The Streamlit demo uses its fitted KNN classifier and scaler.
 
 ## Data and exploration
 
@@ -63,7 +63,7 @@ Activate with `source .venv/bin/activate` on macOS/Linux or `.\.venv\Scripts\Act
 
 ```bash
 python -m pip install -r requirements.txt
-python -m notebook Occupancy_Detection_Experiment_3_Stratified.ipynb
+python -m notebook Smart_Room_Occupancy_Detection.ipynb
 python -m streamlit run app.py
 ```
 
@@ -75,7 +75,7 @@ To reproduce the artifacts, run all notebook cells. The notebook writes six `exp
 
 ```text
 app.py
-Occupancy_Detection_Experiment_3_Stratified.ipynb
+Smart_Room_Occupancy_Detection.ipynb
 data/                               # three original UCI files
 model.joblib, scaler.joblib         # active inference artifacts
 validation_metrics.csv, test_metrics.csv
